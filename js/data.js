@@ -338,16 +338,16 @@ const quizQuestions = [
 
 // Gallery Images Data
 const galleryImages = [
-    { id: 1, country: "Japan", category: "festivals", url: "https://images.unsplash.com/photo-1522559254548-1e5e4c174d7f?w=600", title: "Cherry Blossom Festival" },
+    { id: 1, country: "Japan", category: "festivals", url: "https://images.unsplash.com/photo-1555231955-348aa2312e19?q=80&w=600", title: "Cherry Blossom Festival" },
     { id: 2, country: "Italy", category: "cuisine", url: "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600", title: "Italian Pizza" },
-    { id: 3, country: "India", category: "festivals", url: "https://images.unsplash.com/photo-1604608672516-f1b9b1a8eeb4?w=600", title: "Holi Festival" },
+    { id: 3, country: "India", category: "festivals", url: "https://images.unsplash.com/photo-1603228254119-e6a4d095dc59?w=600", title: "Holi Festival" },
     { id: 4, country: "Mexico", category: "traditions", url: "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=600", title: "Day of the Dead" },
     { id: 5, country: "Egypt", category: "traditions", url: "https://images.unsplash.com/photo-1539650116574-8efeb43e2750?w=600", title: "Pyramids of Giza" },
-    { id: 6, country: "Brazil", category: "festivals", url: "https://images.unsplash.com/photo-1516990601518-d1cf1738c4ae?w=600", title: "Rio Carnival" },
+    { id: 6, country: "Brazil", category: "festivals", url: "https://images.unsplash.com/photo-1560458386-df616c1a8b54?q=80&w=600", title: "Rio Carnival" },
     { id: 7, country: "France", category: "cuisine", url: "https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600", title: "French Pastries" },
     { id: 8, country: "China", category: "traditions", url: "https://images.unsplash.com/photo-1547981609-4b6bfe67ca0b?w=600", title: "Chinese Calligraphy" },
     { id: 9, country: "Greece", category: "traditions", url: "https://images.unsplash.com/photo-1533105079780-92b9be482077?w=600", title: "Santorini Views" },
-    { id: 10, country: "Spain", category: "music", url: "https://images.unsplash.com/photo-1504198453319-5ce911bafcde?w=600", title: "Flamenco Dance" },
+    { id: 10, country: "Spain", category: "music", url: "https://images.unsplash.com/photo-1692455546756-7af4862bfcc4?q=80&w=600", title: "Flamenco Dance" },
     { id: 11, country: "South Korea", category: "cuisine", url: "https://images.unsplash.com/photo-1498654896293-37aacf113fd9?w=600", title: "Korean BBQ" },
     { id: 12, country: "Peru", category: "traditions", url: "https://images.unsplash.com/photo-1587595431973-160d0d94add1?w=600", title: "Machu Picchu" }
 ];
